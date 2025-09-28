@@ -1,0 +1,1122 @@
+[
+    {
+        "sentiment": "NEGATIVE",
+        "text": "The iPhone 15 is the most confusing phone I've used.",
+        "start": 160,
+        "end": 2800,
+        "confidence": 0.8847953,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I spent the last two weeks with it and it definitely has features that rival even the Pro and Ultra phones, like how usable it is under bright sunlight and how shockingly good the main camera is.",
+        "start": 2800,
+        "end": 12880,
+        "confidence": 0.97724086,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Just look at these two photos here.",
+        "start": 12880,
+        "end": 14400,
+        "confidence": 0.8157501,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Can you even tell which one's taken by the Pro iPhone?",
+        "start": 14400,
+        "end": 16880,
+        "confidence": 0.7963434,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "However, what makes it confusing is that the iPhone 15 is still missing some very common features that I even remember my S21 having nearly three years ago.",
+        "start": 16880,
+        "end": 25840,
+        "confidence": 0.7377658,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "And this can certainly make it less competitive than other phones in its $800 price category, but definitely not in physical aspect.",
+        "start": 25840,
+        "end": 33020,
+        "confidence": 0.6304795,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This new matte glass really makes the phone feel different.",
+        "start": 33100,
+        "end": 35740,
+        "confidence": 0.9436349,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This is probably my favorite texture of a matte glass.",
+        "start": 35900,
+        "end": 38540,
+        "confidence": 0.9849081,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It feels almost more soft and smooth than the 15 Pro and the Samsung's.",
+        "start": 38620,
+        "end": 42700,
+        "confidence": 0.8787217,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And this frosted look is pretty cool.",
+        "start": 42700,
+        "end": 44420,
+        "confidence": 0.9860912,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Some people may think that the colors this year are very washed out, and I don't know about the other colors, but this shade of green looks really good.",
+        "start": 44420,
+        "end": 51140,
+        "confidence": 0.8794173,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I think it has just the right amount of saturation and it feels very fresh.",
+        "start": 51140,
+        "end": 54620,
+        "confidence": 0.94924325,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This color and material are also very good at resisting fingerprints.",
+        "start": 54620,
+        "end": 57980,
+        "confidence": 0.9127062,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And same with these matte aluminum sides.",
+        "start": 58160,
+        "end": 60280,
+        "confidence": 0.85007733,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I also like that the corners remain rounded and the edges have become more rounded.",
+        "start": 60280,
+        "end": 64640,
+        "confidence": 0.895124,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It makes holding this phone more comfortable in any orientation.",
+        "start": 64640,
+        "end": 67360,
+        "confidence": 0.9496871,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Overall, the iPhone 15 feels really nice in the hand and I also personally like how light it is.",
+        "start": 67520,
+        "end": 72640,
+        "confidence": 0.9905239,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But a more unique aspect is a two tone design.",
+        "start": 72640,
+        "end": 75080,
+        "confidence": 0.52426934,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The aluminum sides, the camera bump and apple logo are all a darker shade of green compared to the frosted back.",
+        "start": 75080,
+        "end": 80800,
+        "confidence": 0.7555356,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And if you pay attention you'll see even the new USB C port is green on the inside, which is kind of a crazy attention to detail.",
+        "start": 81040,
+        "end": 87680,
+        "confidence": 0.46290892,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "So.",
+        "start": 88080,
+        "end": 88250,
+        "confidence": 0.61702746,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "So it's a shame that the transfer speed is still USB 2.0, which isn't any faster than the old Lightning port.",
+        "start": 88400,
+        "end": 94080,
+        "confidence": 0.8079781,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Now the faster USB3 speed isn't as badly needed on this phone compared to the Pro iPhones because it can't take the larger prores and RAW files anyways.",
+        "start": 94080,
+        "end": 102480,
+        "confidence": 0.53755987,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "But if you ever want to transfer lots of photos then the USB 2.0 speed will definitely haunt you.",
+        "start": 102800,
+        "end": 107720,
+        "confidence": 0.52377737,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And it's not like a USB 3.0 port would be too expensive to add to this phone.",
+        "start": 107720,
+        "end": 111920,
+        "confidence": 0.5605951,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It's an $800 phone and it really should have nicer features like an actually fast port.",
+        "start": 111920,
+        "end": 116480,
+        "confidence": 0.57900506,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Not to mention that many phones at much lower price points still have a USB 3.0 port.",
+        "start": 116640,
+        "end": 121060,
+        "confidence": 0.63910484,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "But this is just the first of many instances where the iPhone 15 feels intentionally held back.",
+        "start": 121060,
+        "end": 126060,
+        "confidence": 0.5127368,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Other than that, the USB C does provide some benefits over Lightning in giving the iPhone more functions and accessories such as this USB C ssd.",
+        "start": 126140,
+        "end": 133740,
+        "confidence": 0.891395,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And now you can also charge some accessories with it.",
+        "start": 133820,
+        "end": 136380,
+        "confidence": 0.7162813,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "So USB C can be a pretty big change for some.",
+        "start": 136380,
+        "end": 138860,
+        "confidence": 0.601235,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But for me, after a year with the 14 Pro, I rarely even plugged it in with a cable because MagSafe is so good it will remain my favorite way to charge, especially because the USB C port doesn't even allow it to charge any faster than before.",
+        "start": 139100,
+        "end": 151740,
+        "confidence": 0.9625793,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "MagSafe accessories like a charge stand, portable battery, car mount are also very clean to use with minimal cables involved.",
+        "start": 152200,
+        "end": 159080,
+        "confidence": 0.93893296,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Now going to the display, it certainly has very impressive specs.",
+        "start": 159240,
+        "end": 162840,
+        "confidence": 0.9710372,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It's super sharp at 461 pixels per inch which is the same as on the iPhone 15 Pro.",
+        "start": 162840,
+        "end": 168120,
+        "confidence": 0.92994595,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And now it can go just as bright as well to 2000 nits peak brightness which is slightly more than the S23's 1750 nits peak brightness and it's a significant improvement to last gen's 1200 nits.",
+        "start": 168280,
+        "end": 178990,
+        "confidence": 0.93794703,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This upgrade definitely makes it a lot more visible under bright sunlight.",
+        "start": 179380,
+        "end": 182500,
+        "confidence": 0.9618118,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The screen looks great, but once you interact with it you'll realize that it's still 60 hertz and this is definitely an anomaly.",
+        "start": 182500,
+        "end": 189220,
+        "confidence": 0.6930814,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "When you look at its competitors, no comparably priced Android phones runs at 60Hz.",
+        "start": 189220,
+        "end": 193580,
+        "confidence": 0.5780417,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Even a $300 phone, the Samsung A23 is 90Hz.",
+        "start": 193580,
+        "end": 197380,
+        "confidence": 0.5522501,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Coming from using 120Hz on the daily, I can definitely notice a difference.",
+        "start": 197460,
+        "end": 201340,
+        "confidence": 0.57368565,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "The iPhone 15's animations just feel noticeably less smooth, like opening and closing up an app scrolling through something changing between the cameras.",
+        "start": 201340,
+        "end": 209180,
+        "confidence": 0.7859543,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Limiting to 60 Hz is one ways that Apple is using to differentiate from the pro models.",
+        "start": 209180,
+        "end": 213920,
+        "confidence": 0.51260924,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "But I think this move is really hurting the iPhone 15's appeal.",
+        "start": 214320,
+        "end": 217760,
+        "confidence": 0.8221437,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "Like even though it has the same processor as the iPhone 14 Pro, having less smooth of a screen just makes it feel not nearly as nice.",
+        "start": 217840,
+        "end": 225200,
+        "confidence": 0.67081857,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And unlike the pro iPhones, the screen cannot change its refresh rate.",
+        "start": 225200,
+        "end": 229040,
+        "confidence": 0.5947045,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "So despite having an oled screen, the iPhone 15 does not have always on display, probably because refreshing at 60 Hz continuously would drain too much battery.",
+        "start": 229280,
+        "end": 237640,
+        "confidence": 0.49984282,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "It really is a shame because I actually really like the always on display.",
+        "start": 237640,
+        "end": 241080,
+        "confidence": 0.4601728,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Having a dim wallpaper makes it very aesthetically pleasing.",
+        "start": 241080,
+        "end": 244060,
+        "confidence": 0.9281879,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And the lock screen widgets that also show up gives good info just at a glance, such as these weather widgets from Overdrop.",
+        "start": 244140,
+        "end": 249900,
+        "confidence": 0.9019861,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Not having variable refresh rate screen also affects the standby mode.",
+        "start": 249980,
+        "end": 253420,
+        "confidence": 0.50534856,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This is like a cool screensaver for the iPhone.",
+        "start": 253420,
+        "end": 255620,
+        "confidence": 0.96575266,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "When charging and horizontal it can show all sorts of widgets, some photos and many Clock designs.",
+        "start": 255620,
+        "end": 260940,
+        "confidence": 0.6787253,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I really like this feature on the Pro iPhones where it's shown all the time.",
+        "start": 260940,
+        "end": 264220,
+        "confidence": 0.98102343,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "However, on the iPhone 15 it's a lot less useful because it turns off after less than a minute and I have to tap it again to wake it up.",
+        "start": 264460,
+        "end": 271320,
+        "confidence": 0.8696358,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "But I've also noticed it randomly turns on.",
+        "start": 271470,
+        "end": 273470,
+        "confidence": 0.6956343,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "Sometimes I find the flashing on and off pretty distracting, so I've actually disabled this feature.",
+        "start": 273470,
+        "end": 278190,
+        "confidence": 0.83404094,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "And one more thing that feels missing on the iPhone 15 is a telephoto camera.",
+        "start": 278190,
+        "end": 281910,
+        "confidence": 0.5527329,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "I'm reminded of this every time I try to zoom in.",
+        "start": 281910,
+        "end": 284070,
+        "confidence": 0.70975214,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "This year the main camera is higher resolution and it can give you pretty decent photos at 2 times zoom, but at 3 times zoom, even next to the Samsung S21, my almost 3 year old Android phone, it's noticeably not as good and it only gets worse the more you zoom in.",
+        "start": 284070,
+        "end": 298310,
+        "confidence": 0.804946,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But that aside, I've been super impressed with how good the main camera is.",
+        "start": 298310,
+        "end": 301870,
+        "confidence": 0.9841664,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It's now 48 megapixels, which matches the iPhone 15 Pro's main camera.",
+        "start": 301870,
+        "end": 305770,
+        "confidence": 0.7474019,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "They're not exactly the same.",
+        "start": 305770,
+        "end": 307250,
+        "confidence": 0.55222404,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The sensor on the 15 is slightly smaller, but the lens is faster and it lets in more light and the result is that it looks almost the same as the iPhone 15 Pro Max's photo, even when zoomed in a ton.",
+        "start": 307250,
+        "end": 317330,
+        "confidence": 0.8255278,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Both of These images are 24 megapixels, which is the new default on all the new iPhones.",
+        "start": 317330,
+        "end": 322170,
+        "confidence": 0.63645023,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This is a really great change since the higher resolution makes the image more detailed with less sharpening artifacts, and it's only about 1.5 times larger than 12 megapixel photos.",
+        "start": 322170,
+        "end": 331120,
+        "confidence": 0.96974975,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But for this phone, the best camera in the price range is by far the S23 with a really nice 50 megapixel main camera and a good telephoto camera too.",
+        "start": 331270,
+        "end": 339510,
+        "confidence": 0.97785246,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "However, now the iPhone 15's main camera is notably better than the S23's just take a look at these two photos, both taken using their default modes.",
+        "start": 339590,
+        "end": 347510,
+        "confidence": 0.883655,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone 15 photo has so much more detail in the tree and the building.",
+        "start": 347510,
+        "end": 350870,
+        "confidence": 0.93231,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "It's the same when indoors too.",
+        "start": 351030,
+        "end": 352590,
+        "confidence": 0.82528967,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The Samsung photo has a lot more sharpening and looks less natural than the iPhone's photo.",
+        "start": 352590,
+        "end": 356790,
+        "confidence": 0.45528096,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "But actually this difference is partially due to the iPhone photo being 24 megapixels versus 12 megapixels on the Samsung.",
+        "start": 356790,
+        "end": 363570,
+        "confidence": 0.749934,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "When they're both at their highest resolution, 48 and 50 megapixels.",
+        "start": 363570,
+        "end": 367010,
+        "confidence": 0.52533025,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The difference in quality is a lot smaller, although the tree and the building still look a little bit better and more detailed in the iPhone's photo.",
+        "start": 367090,
+        "end": 373730,
+        "confidence": 0.8468669,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It's really great that the iPhone 15's main camera image quality is on par with the best out there.",
+        "start": 373730,
+        "end": 378530,
+        "confidence": 0.9899304,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "But not just that.",
+        "start": 378850,
+        "end": 379810,
+        "confidence": 0.72276634,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "There's actually a big hidden advantage because it can focus as close as 4 and a half inches, whereas the 15 Pro Max can only focus as close as about 6 and a half inches.",
+        "start": 379810,
+        "end": 389010,
+        "confidence": 0.55913645,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And any closer it will switch the lower quality macro mode.",
+        "start": 389010,
+        "end": 392290,
+        "confidence": 0.5449276,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "So for the times where you're trying to take a photo of something close up, the iPhone 15 will probably be better for it.",
+        "start": 392450,
+        "end": 397650,
+        "confidence": 0.6998342,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But do Note that the iPhone 15 Pro Max can still focus much closer with its macro mode, although the image quality is much lower than with the main camera.",
+        "start": 397890,
+        "end": 405810,
+        "confidence": 0.6230429,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The iPhone 15 doesn't have this mode, which also means that its ultra wide lens cannot change its focus.",
+        "start": 405810,
+        "end": 410850,
+        "confidence": 0.5665665,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "For environmental shots.",
+        "start": 410930,
+        "end": 412130,
+        "confidence": 0.7666241,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This is perfectly fine.",
+        "start": 412130,
+        "end": 413410,
+        "confidence": 0.78874314,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "However, when there's a subject involved, being able to focus like how the pro models can is still an advantage.",
+        "start": 413570,
+        "end": 419090,
+        "confidence": 0.5021214,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But to be fair, at the same price range, the S23's ultrawide also cannot change its focus and their quality is pretty similar.",
+        "start": 419360,
+        "end": 425840,
+        "confidence": 0.60133,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But the Samsung image is quite a bit more sharpened as you can see in these leaves here for the selfie.",
+        "start": 425920,
+        "end": 430880,
+        "confidence": 0.6552319,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "I think the iPhone can be a bit too aggressive with the processing like sharpening and contrast, which tends to not produce the most pleasing skin.",
+        "start": 430880,
+        "end": 437600,
+        "confidence": 0.87141407,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Here it is next to the S23 which still has my favorite selfie camera for video taken on the main camera.",
+        "start": 437600,
+        "end": 443280,
+        "confidence": 0.93217826,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The quality is actually shockingly similar between the iPhone 15 and the S23, and the stabilization is pretty similar too.",
+        "start": 443280,
+        "end": 450050,
+        "confidence": 0.9113254,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This year the iPhone 15 gained the ability to add portrait mode effect to photos in post, and it can do it on pretty much any kind of subject.",
+        "start": 450440,
+        "end": 457400,
+        "confidence": 0.8675341,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This is pretty cool and I can see myself using it occasionally.",
+        "start": 457400,
+        "end": 460280,
+        "confidence": 0.98803306,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Another software feature that I like is the new Horizon level.",
+        "start": 460280,
+        "end": 463320,
+        "confidence": 0.96624535,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Overall, the iPhone 15's sole two cameras are great and to be honest, I'm shocked that the main camera photos are just as good as from the pro model.",
+        "start": 463480,
+        "end": 471320,
+        "confidence": 0.9547986,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "But unlike most of its competitors, not having a telephoto camera puts it at a distinct disadvantage when taking photos of anything that's even slightly farther away.",
+        "start": 471320,
+        "end": 480040,
+        "confidence": 0.6148332,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "So it might have the best main camera in in its price range, but definitely not the best camera system.",
+        "start": 480200,
+        "end": 484980,
+        "confidence": 0.4508495,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "And as for the software, so the notch is replaced by the Dynamic island.",
+        "start": 485060,
+        "end": 488980,
+        "confidence": 0.70348686,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And after using it on the iPhone 14 Pro throughout the past year, I can say that it is very helpful in day to day use for being able to monitor something while still doing other things on the phone.",
+        "start": 489300,
+        "end": 498980,
+        "confidence": 0.9744907,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And there are well known apps that have a function for this like Uber shows Ride information and United Airlines shows flight status there, but you can also just have a cute little pixel pet on the island.",
+        "start": 498980,
+        "end": 509460,
+        "confidence": 0.6294307,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And there's also this funny and honestly kind of addicting game called Hit the Island.",
+        "start": 509620,
+        "end": 514270,
+        "confidence": 0.94174653,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The rest of the software also got a refresh with iOS 17.",
+        "start": 514350,
+        "end": 517470,
+        "confidence": 0.52085483,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I've been on it for a while now and here are some of my favorite features.",
+        "start": 517550,
+        "end": 521070,
+        "confidence": 0.9819733,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The first one is the lock screen.",
+        "start": 521070,
+        "end": 522750,
+        "confidence": 0.7541611,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I love being able to make multiple lock screens each with their own widgets.",
+        "start": 522750,
+        "end": 526190,
+        "confidence": 0.968221,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And in iOS 17 there are some new Astronomy wallpapers and live photo wallpapers are brought back as well.",
+        "start": 526270,
+        "end": 532190,
+        "confidence": 0.6282491,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Now when the phone wakes, the live photo plays in slow motion, which is really funny and it has become one of my favorite wallpaper types.",
+        "start": 532190,
+        "end": 537990,
+        "confidence": 0.969092,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Widgets on the lock screen are very handy, but now they can actually be interactive.",
+        "start": 538380,
+        "end": 542780,
+        "confidence": 0.9492523,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Like I can check things off of my to do list right from the lock screen, which leads me to the home screen that now also supports interactive widgets.",
+        "start": 542940,
+        "end": 549860,
+        "confidence": 0.6957941,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Other than that though, the home screen is just the same as before.",
+        "start": 549860,
+        "end": 552700,
+        "confidence": 0.6776296,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I think some kind of theming support like what's available on Android phones can be nice so that there's a quick way to make the home screen look nicer.",
+        "start": 553020,
+        "end": 560100,
+        "confidence": 0.9230264,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Okay, and this next one is honestly an underrated feature.",
+        "start": 560100,
+        "end": 562860,
+        "confidence": 0.5319627,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "In the photo gallery.",
+        "start": 563020,
+        "end": 564140,
+        "confidence": 0.7561262,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Live photos can be changed to have a bunch of different effects like the bounce or long exposure which can look very cool for waterfalls and things like that.",
+        "start": 564140,
+        "end": 571640,
+        "confidence": 0.94274306,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And social media apps like Instagram and iPhone can do all sorts of animations for live photo like the slow mo effect.",
+        "start": 571640,
+        "end": 577520,
+        "confidence": 0.72821367,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "There are also some pretty entertaining features like making stickers in the photo gallery and effects and facetime like these hearts.",
+        "start": 577760,
+        "end": 584640,
+        "confidence": 0.9601732,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "These are not really useful things and some people probably won't ever use them, but I think they can make calling or texting family and friends a lot more fun, so I think it's great.",
+        "start": 584640,
+        "end": 593040,
+        "confidence": 0.806325,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I also wish that the new action button on the iPhone 15 pros can be given to the 15 as well.",
+        "start": 593040,
+        "end": 597560,
+        "confidence": 0.78575057,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Having a shortcut button is pretty handy.",
+        "start": 597560,
+        "end": 599740,
+        "confidence": 0.9375077,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Probably next year the action button will be on all the new iPhones because there is kind of this trend where the base iPhone will get features from the Pro model one year later.",
+        "start": 599740,
+        "end": 607900,
+        "confidence": 0.5013522,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And speaking of which, the iPhone 15 got the chip that was in the iPhone 14 Pro for the CPU.",
+        "start": 607900,
+        "end": 612700,
+        "confidence": 0.70567805,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It's quite a bit faster than the S23's Snapdragon 8 Gen 2 chip for both single core and multi core.",
+        "start": 612700,
+        "end": 618220,
+        "confidence": 0.8351311,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "You rarely feel CPU difference in real life, but being faster can still help it stay smooth for a longer time.",
+        "start": 618220,
+        "end": 623900,
+        "confidence": 0.6709652,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "However, for GPU, the A16 is about 19% slower than the 8 gen 2.",
+        "start": 623980,
+        "end": 628460,
+        "confidence": 0.665038,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Also, the iPhone 15 thermal throttle models almost instantly.",
+        "start": 628700,
+        "end": 631880,
+        "confidence": 0.8205541,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "After just two minutes the performance significantly decreases, whereas the S23's performance just slowly declines.",
+        "start": 631880,
+        "end": 638160,
+        "confidence": 0.6477435,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "So the iPhone 15 is definitely not the best for more demanding games.",
+        "start": 638160,
+        "end": 641400,
+        "confidence": 0.90091985,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "But even for lighter games, the 60Hz screen alone already makes it not great for everyday use though like web browsing and watching some videos, the performance isn't a concern at all.",
+        "start": 641560,
+        "end": 651160,
+        "confidence": 0.711566,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Also, in a way, the thermal throttling helps to preserve the Battery Life.",
+        "start": 651320,
+        "end": 655160,
+        "confidence": 0.5017293,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "After 40 minutes of running a gaming benchmark, the iPhone dropped 22% while the S23 dropped 30%.",
+        "start": 655160,
+        "end": 660800,
+        "confidence": 0.55894524,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "But when they're not doing something intensive, the battery percentage drop is actually very similar.",
+        "start": 661350,
+        "end": 665830,
+        "confidence": 0.64218915,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "After playing a 1080p livestream for six and a half hours while on Wi fi with airplane Mode and around 70% brightness, the iPhone dropped 44% and the S23 dropped 47%.",
+        "start": 665990,
+        "end": 677189,
+        "confidence": 0.5534107,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Now the iPhone does have a 14% smaller battery at just 3349mAh, so it is quite a bit more efficient than the S23.",
+        "start": 677350,
+        "end": 685830,
+        "confidence": 0.9045975,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Neither of these two phones have spectacular battery life since they are small phones with a relatively small battery.",
+        "start": 685830,
+        "end": 691630,
+        "confidence": 0.5514721,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I found that with the iPhone 15, as long as I'm not doing anything too crazy, it can last all day without a problem.",
+        "start": 691630,
+        "end": 697250,
+        "confidence": 0.9450072,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Okay, so the iPhone 15 is really a conundrum.",
+        "start": 697490,
+        "end": 700690,
+        "confidence": 0.57697874,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "While it has impeccable design, an impressive main camera, and decent battery life, it does fall short in certain areas like the screen refresh rate, absence of the telephoto lens, and outdated port speed.",
+        "start": 700690,
+        "end": 711690,
+        "confidence": 0.438363,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "These intentional omissions compared to both its Pro counterpart and even older, less expensive competitors, makes it a challenging sell in its price category.",
+        "start": 711690,
+        "end": 720030,
+        "confidence": 0.6416306,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "For those who are into the Apple ecosystem and maybe primarily valuing the design and main camera quality, the iPhone 15 can be great.",
+        "start": 720420,
+        "end": 727460,
+        "confidence": 0.97602594,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "But if you want more than that, then there are much better options out there at the same price.",
+        "start": 727620,
+        "end": 731860,
+        "confidence": 0.61012006,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "If you found this review helpful, please remember to like and subscribe.",
+        "start": 731860,
+        "end": 735140,
+        "confidence": 0.91037416,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "You can follow me on my other socials and you can watch more here.",
+        "start": 735140,
+        "end": 737940,
+        "confidence": 0.69339967,
+        "speaker": null
+    }
+]

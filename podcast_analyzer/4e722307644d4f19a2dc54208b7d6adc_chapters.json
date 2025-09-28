@@ -1,0 +1,85 @@
+{
+    "chapters": [
+        {
+            "summary": "The increasing use of AI seen across conflict zones has prompted concerns about the erosion of human oversight. The international conversation on regulating military AI gained momentum in 2023. Despite years of discussions, meaningful progress on governance has been limited. We hope to cover the current state of global governance efforts.",
+            "headline": "Carnegie India explores the issue of AI in the military domain",
+            "gist": "Interpreting India: AI in the Military",
+            "start": 240,
+            "end": 193130
+        },
+        {
+            "summary": "Shimona Mohan is a leading voice at the intersection of security, emerging technologies, disarmament, gender and ethical governance. Recently named one of the hundred brilliant women in AI ethics for the year 2024. Her research focuses on technologies such as AI and cybersecurity examined through the lens of gender and ethics.",
+            "headline": "Shimona Mohan is a leading voice on security, ethics and AI",
+            "gist": "Interpreting India",
+            "start": 193850,
+            "end": 270730
+        },
+        {
+            "summary": "There is a massive proliferation of AI within military applications. Military expenditures across the world are at an all time high. New technologies like AI are lending billions of dollars to this kind of military research and application. What are some of the trends that you're noticing emerge out of this phenomenon?",
+            "headline": "There is a massive proliferation of AI within military applications today",
+            "gist": "The Use of AI in Civilian Wars",
+            "start": 270970,
+            "end": 472450
+        },
+        {
+            "summary": " Unity's research has established a taxonomy of the risks associated with AI in peace and security. Part of these risks are inherent to AI technology, the way that it is designed and employed in different contexts. There's also a separate category of risks which are grouped under human machine interaction.",
+            "headline": "What are the risks that AI produces when applied to peace and security",
+            "gist": "The dual use of AI in peace and security",
+            "start": 472450,
+            "end": 1024860
+        },
+        {
+            "summary": "What are the implications of this new sort of era of weapons enabled by AI on the processes that seek to govern the use of these weapons? What are some of the changes that you're seeing or that you anticipate will need to take place in disarmament debates.",
+            "headline": "What are implications of AI on the processes that govern the use of weapons",
+            "gist": "The implications of AI for weapons",
+            "start": 1026220,
+            "end": 1293750
+        },
+        {
+            "summary": "There are two parallel processes that are taking place on military AI. One on laws and one on the broader use of AI in military. Could you tell us a little bit about the different strands within that broad umbrella, which is military AI?",
+            "headline": "There are two parallel processes taking place on military AI",
+            "gist": "Separation of Military AI and Governance",
+            "start": 1293750,
+            "end": 1558710
+        },
+        {
+            "summary": "We're almost at a decade when it comes to conversations at the governmental, at the Group of Governmental Experts, where laws are kind at the UN. But consensus has been hard to come by. What do you think are the challenges that have, that have prevented concrete steps?",
+            "headline": "The Group of Governmental Experts has been discussing lethal autonomous weapons since 2013",
+            "gist": "GGE: The Need for Legislation on Intelligence Weapons",
+            "start": 1558710,
+            "end": 2022300
+        },
+        {
+            "summary": "How does IHL particularly apply to laws? And what are the different opinions that we've heard from stakeholders. How do we apply IHL to this kind of lifecycle approach when it comes to laws. This lifecycle management is also being actively explored at a policy level across and within regions.",
+            "headline": "You've spoken about the accountability debate around lethal autonomous weapons",
+            "gist": "How does IHL apply to lethal autonomous weapons?",
+            "start": 2022380,
+            "end": 2500680
+        },
+        {
+            "summary": "Bias, but particularly gender based biases, not very often sort of the top of the agenda. But the larger picture around biases is much larger than just laws themselves. It's also military AI, it's also civilian applications of AI, and then it's on a much, much larger level at a societal level.",
+            "headline": "Unider has done important work on understanding bias, both ethnic and gender based",
+            "gist": "The AI Bias Problem",
+            "start": 2501160,
+            "end": 2916960
+        },
+        {
+            "summary": "UN says states that are discussing lethal autonomous weapons at the GGE should conclude by 2026 a legally binding instrument. What is the future of warfare and governing AI? What do you think the intergovernmental community needs to do to tackle these emerging risks?",
+            "headline": "The debate around lethal autonomous weapons and military AI has been ongoing for years",
+            "gist": "What Will the Future of Lethal Autonomous Weapons Look Like?",
+            "start": 2916960,
+            "end": 3230610
+        },
+        {
+            "summary": "We'll be back in two weeks with the new episode to make sure you don't miss it. Be sure to subscribe on Apple podcasts for Spotify, Amazon Music, YouTube or wherever you get your podcasts from. Thank you once again Shimona and see you next time.",
+            "headline": "Shimona: Thank you for having me. It was a pleasure",
+            "gist": "A Conversation with Carnegie India's Shivana",
+            "start": 3230610,
+            "end": 3284470
+        }
+    ],
+    "audio_url": "https://audio.listennotes.com/e/p/4e722307644d4f19a2dc54208b7d6adc/",
+    "thumbnail": "https://cdn-images-3.listennotes.com/podcasts/interpreting-india/military-ai-and-autonomous-vl7ct2_AE0U-m8TAcOxZXFC.300x300.jpg",
+    "podcast_title": "Interpreting India",
+    "episode_title": "Military AI and Autonomous Weapons: Gender, Ethics, and Governance"
+}
